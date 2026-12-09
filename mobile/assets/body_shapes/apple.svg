@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 160" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Head -->
+  <circle cx="40" cy="16" r="10" />
+  <!-- Neck -->
+  <line x1="40" y1="26" x2="40" y2="32" />
+  <!-- Shoulders (medium) -->
+  <line x1="22" y1="38" x2="58" y2="38" />
+  <!-- Body - Apple: wider midsection/belly, narrower hips -->
+  <!-- Left side -->
+  <path d="M22,38 Q10,55 12,72 Q14,90 24,105" />
+  <!-- Right side -->
+  <path d="M58,38 Q70,55 68,72 Q66,90 56,105" />
+  <!-- Hips bottom -->
+  <path d="M24,105 Q24,112 28,115" />
+  <path d="M56,105 Q56,112 52,115" />
+  <!-- Left leg -->
+  <line x1="28" y1="115" x2="26" y2="150" />
+  <!-- Right leg -->
+  <line x1="52" y1="115" x2="54" y2="150" />
+  <!-- Belly line hint -->
+  <path d="M16,68 L64,68" stroke-dasharray="2,3" opacity="0.4" />
+</svg>

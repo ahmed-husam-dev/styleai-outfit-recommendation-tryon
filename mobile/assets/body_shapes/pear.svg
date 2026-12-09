@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 160" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Head -->
+  <circle cx="40" cy="16" r="10" />
+  <!-- Neck -->
+  <line x1="40" y1="26" x2="40" y2="32" />
+  <!-- Shoulders (narrow) -->
+  <line x1="24" y1="38" x2="56" y2="38" />
+  <!-- Body - Pear: narrow shoulders, wider hips -->
+  <!-- Left side -->
+  <path d="M24,38 Q23,50 28,65 Q14,85 10,105" />
+  <!-- Right side -->
+  <path d="M56,38 Q57,50 52,65 Q66,85 70,105" />
+  <!-- Hips bottom -->
+  <path d="M10,105 Q10,112 26,115" />
+  <path d="M70,105 Q70,112 54,115" />
+  <!-- Left leg -->
+  <line x1="26" y1="115" x2="24" y2="150" />
+  <!-- Right leg -->
+  <line x1="54" y1="115" x2="56" y2="150" />
+  <!-- Hip line hint -->
+  <path d="M16,95 L64,95" stroke-dasharray="2,3" opacity="0.4" />
+</svg>

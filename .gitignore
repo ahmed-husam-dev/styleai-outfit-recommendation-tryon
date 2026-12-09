@@ -1,0 +1,45 @@
+# ---- Secrets (never commit) ----
+.env
+*.env
+!.env.example
+*adminsdk*.json
+firebase-credentials.json
+google-services.json
+GoogleService-Info.plist
+mobile/lib/firebase_options.dart
+local.properties
+key.properties
+*.jks
+*.keystore
+
+# ---- Python ----
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# ---- Models and data (too large / licensed separately) ----
+backend/models/*.pt
+backend/ml_models/
+backend/data/
+
+# ---- Flutter / mobile build output ----
+mobile/build/
+mobile/.dart_tool/
+mobile/.flutter-plugins*
+mobile/ios/Pods/
+mobile/ios/.symlinks/
+mobile/android/.gradle/
+**/xcuserdata/
+
+# ---- Editors / OS ----
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# ---- Flutter generated (machine-specific) ----
+mobile/ios/Flutter/Generated.xcconfig
+mobile/ios/Flutter/flutter_export_environment.sh
+mobile/ios/Flutter/ephemeral/
+mobile/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java

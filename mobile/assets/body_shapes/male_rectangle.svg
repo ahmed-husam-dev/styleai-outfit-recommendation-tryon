@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 160" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Head -->
+  <circle cx="40" cy="14" r="9" />
+  <!-- Neck (wider/squarer) -->
+  <path d="M36,23 L36,30 L44,30 L44,23" />
+  <!-- Shoulders with shoulder caps -->
+  <path d="M36,30 Q20,31 20,40" />
+  <path d="M44,30 Q60,31 60,40" />
+  <line x1="20" y1="40" x2="60" y2="40" />
+  <!-- Body - Rectangle: straight sides, minimal waist -->
+  <line x1="20" y1="40" x2="21" y2="106" />
+  <line x1="60" y1="40" x2="59" y2="106" />
+  <!-- Hips bottom -->
+  <path d="M21,106 Q21,113 28,116" />
+  <path d="M59,106 Q59,113 52,116" />
+  <!-- Legs -->
+  <line x1="28" y1="116" x2="26" y2="152" />
+  <line x1="52" y1="116" x2="54" y2="152" />
+  <!-- Waist hint -->
+  <path d="M21,73 L59,73" stroke-dasharray="2,3" opacity="0.4" />
+</svg>

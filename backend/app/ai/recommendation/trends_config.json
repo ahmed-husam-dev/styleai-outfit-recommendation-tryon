@@ -1,0 +1,84 @@
+{
+  "version": "2024-2025",
+  "last_updated": "2025-04-07",
+  "max_bonus": 10.0,
+  "trends": [
+    {
+      "name": "Quiet Luxury",
+      "bonus": 5.0,
+      "description": "Neutral tones + minimal accessories = understated elegance",
+      "colors": ["Beige", "Camel", "Cream", "Ivory", "Taupe", "Tan", "Nude"],
+      "max_accessories": 2,
+      "active": true
+    },
+    {
+      "name": "Earth Tones",
+      "bonus": 4.0,
+      "description": "Brown, olive, rust, forest green combinations",
+      "colors": ["Brown", "Olive", "Rust", "Forest Green", "Tan", "Camel", "Khaki", "Terracotta"],
+      "min_matching": 2,
+      "active": true
+    },
+    {
+      "name": "Monochrome",
+      "bonus": 4.0,
+      "description": "All items in the same color family",
+      "type": "monochrome",
+      "active": true
+    },
+    {
+      "name": "Bold Minimalism",
+      "bonus": 3.5,
+      "description": "One statement color on a neutral base",
+      "type": "one_bold_on_neutral",
+      "active": true
+    },
+    {
+      "name": "Black and Camel",
+      "bonus": 3.0,
+      "description": "Classic luxury pairing",
+      "required_colors": ["Black", "Camel"],
+      "active": true
+    },
+    {
+      "name": "Layered Look",
+      "bonus": 2.0,
+      "description": "Outfit includes jacket/outerwear for depth",
+      "requires_jacket": true,
+      "active": true
+    },
+    {
+      "name": "Denim and White",
+      "bonus": 2.0,
+      "description": "Clean casual combination",
+      "required_colors": ["Blue", "White"],
+      "requires_denim": true,
+      "active": true
+    },
+    {
+      "name": "Cherry Red Accent",
+      "bonus": 2.5,
+      "description": "2025 Pantone-inspired red statement piece",
+      "colors": ["Red", "Cherry", "Crimson"],
+      "max_matching": 1,
+      "active": true
+    },
+    {
+      "name": "Soft Pastels",
+      "bonus": 2.0,
+      "description": "Spring/Summer 2025 pastel palette",
+      "colors": ["Pastel", "Light Pink", "Light Blue", "Lavender", "Mint", "Peach"],
+      "min_matching": 2,
+      "season": "Spring",
+      "active": true
+    },
+    {
+      "name": "Power Suit",
+      "bonus": 3.0,
+      "description": "Matching formal top + bottom + blazer",
+      "requires_jacket": true,
+      "style": "Formal",
+      "active": true
+    }
+  ]
+}

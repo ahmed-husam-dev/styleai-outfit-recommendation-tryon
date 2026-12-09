@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 160" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Head -->
+  <circle cx="40" cy="14" r="9" />
+  <!-- Neck (wider/squarer) -->
+  <path d="M36,23 L36,30 L44,30 L44,23" />
+  <!-- Shoulders with caps (narrower) -->
+  <path d="M36,30 Q26,31 26,40" />
+  <path d="M44,30 Q54,31 54,40" />
+  <line x1="26" y1="40" x2="54" y2="40" />
+  <!-- Body - Triangle: narrow shoulders widening to broad hips -->
+  <path d="M26,40 Q24,56 20,72 Q14,90 12,106" />
+  <path d="M54,40 Q56,56 60,72 Q66,90 68,106" />
+  <!-- Hips bottom (wide) -->
+  <path d="M12,106 Q12,113 24,116" />
+  <path d="M68,106 Q68,113 56,116" />
+  <!-- Legs -->
+  <line x1="24" y1="116" x2="22" y2="152" />
+  <line x1="56" y1="116" x2="58" y2="152" />
+  <!-- Hip hint -->
+  <path d="M14,98 L66,98" stroke-dasharray="2,3" opacity="0.4" />
+</svg>
